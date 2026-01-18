@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand">
+      <h1>Contact</h1>
+      <p class="subtitle">Let's discuss your projects</p>
+    </div>
+  </header>
+
+  <nav class="site-nav">
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="education.html">Education</a></li>
+      <li><a href="skills.html">Skills</a></li>
+      <li><a href="experience.html">Experience</a></li>
+      <li><a href="projects.html">Projects</a></li>
+      <li><a href="hobbies.html">Hobbies</a></li>
+      <li><a href="quiz.html">Quiz</a></li>
+      <li><a href="contact.html" aria-current="page">Contact</a></li>
+      <li><a href="testimonial.html">Testimonial</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <div class="contact-container">
+      <div class="contact-info-card card">
+        <h2>Let's Stay in Touch</h2>
+        <p>Feel free to contact me to discuss projects, collaborations, or simply to connect.</p>
+        
+        <div class="contact-methods">
+          <div class="contact-item">
+            <span class="contact-icon">📧</span>
+            <div>
+              <strong>Email</strong>
+              <p><a href="mailto:ahmed.fakhfakh01@gmail.com">ahmed.fakhfakh01@gmail.com</a></p>
+            </div>
+          </div>
+          
+          <div class="contact-item">
+            <span class="contact-icon">📱</span>
+            <div>
+              <strong>Phone</strong>
+              <p><a href="tel:+21655914385">+216 55 914 385</a></p>
+            </div>
+          </div>
+          
+          <div class="contact-item">
+            <span class="contact-icon">💼</span>
+            <div>
+              <strong>LinkedIn</strong>
+              <p><a href="https://www.linkedin.com/in/ahmed-fakhfakh-881bb6146/" target="_blank">Ahmed Fakhfakh</a></p>
+            </div>
+          </div>
+          
+          <div class="contact-item">
+            <span class="contact-icon">💻</span>
+            <div>
+              <strong>GitHub</strong>
+              <p><a href="https://github.com/Ahmedfakhfekh" target="_blank">@Ahmedfakhfekh</a></p>
+            </div>
+          </div>
+        </div>
+        
+        <a href="mailto:ahmed.fakhfakh01@gmail.com?subject=Contact from portfolio&body=Hello Ahmed,%0D%0A%0D%0A" class="btn primary btn-email">
+          📧 Send an Email
+        </a>
+      </div>
+
+      <form class="card form" id="contactForm">
+        <h2>Contact Form</h2>
+        
+        <label for="nom">Full Name:</label>
+        <input id="nom" type="text" placeholder="Your name" required>
+
+        <label for="email">Email:</label>
+        <input id="email" type="email" placeholder="your.email@example.com" required>
+
+        <label for="sujet">Subject:</label>
+        <input id="sujet" type="text" placeholder="Subject of your message" required>
+
+        <label for="message">Message:</label>
+        <textarea id="message" rows="6" placeholder="Your message..." required></textarea>
+
+        <button type="button" onclick="sendEmail()" class="btn primary">Send Message</button>
+      </form>
+    </div>
+  </main>
+
+  <script>
+    function sendEmail() {
+      const nom = document.getElementById('nom').value;
+      const email = document.getElementById('email').value;
+      const sujet = document.getElementById('sujet').value;
+      const message = document.getElementById('message').value;
+      
+      if (!nom || !email || !sujet || !message) {
+        alert('Please fill in all fields');
+        return;
+      }
+      
+      const mailtoLink = `mailto:ahmed.fakhfakh01@gmail.com?subject=${encodeURIComponent(sujet)}&body=${encodeURIComponent('From: ' + nom + '\nEmail: ' + email + '\n\nMessage:\n' + message)}`;
+      
+      window.location.href = mailtoLink;
+    }
+  </script>
+
+  <footer>
+    <p>&copy; 2026 - Ahmed Fakhfakh | Personal Portfolio</p>
+  </footer>
+</body>
+</html>

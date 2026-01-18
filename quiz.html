@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Ahmed Quiz | Ahmed Fakhfakh</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand">
+      <h1>About Ahmed Quiz</h1>
+      <p class="subtitle">Test your knowledge about Ahmed Fakhfakh</p>
+    </div>
+  </header>
+
+  <nav class="site-nav">
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="education.html">Education</a></li>
+      <li><a href="skills.html">Skills</a></li>
+      <li><a href="experience.html">Experience</a></li>
+      <li><a href="projects.html">Projects</a></li>
+      <li><a href="hobbies.html">Hobbies</a></li>
+      <li><a href="quiz.html" aria-current="page">Quiz</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="testimonial.html">Testimonial</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <form id="quizForm" class="card quiz">
+      <h2>How Well Do You Know Ahmed?</h2>
+
+      <fieldset>
+        <legend>1. Where is Ahmed from?</legend>
+        <label><input type="radio" name="q1" value="a"> Sfax, Tunisia</label>
+        <label><input type="radio" name="q1" value="b"> Tunis, Tunisia</label>
+        <label><input type="radio" name="q1" value="c"> Paris, France</label>
+      </fieldset>
+
+      <fieldset>
+        <legend>2. What is Ahmed currently studying?</legend>
+        <label><input type="radio" name="q2" value="a"> Computer Science</label>
+        <label><input type="radio" name="q2" value="b"> Software Engineering</label>
+        <label><input type="radio" name="q2" value="c"> Data Science</label>
+      </fieldset>
+
+      <fieldset>
+        <legend>3. Which university does Ahmed attend?</legend>
+        <label><input type="radio" name="q3" value="a"> University of Sfax</label>
+        <label><input type="radio" name="q3" value="b"> International Institute of Technology (IIT)</label>
+        <label><input type="radio" name="q3" value="c"> ESPRIT</label>
+      </fieldset>
+
+      <fieldset>
+        <legend>4. Where is Ahmed currently working as a Trainer?</legend>
+        <label><input type="radio" name="q4" value="a"> Smart Skills Academy</label>
+        <label><input type="radio" name="q4" value="b"> Gomycode</label>
+        <label><input type="radio" name="q4" value="c"> IIT</label>
+      </fieldset>
+
+      <fieldset>
+        <legend>5. What type of game is Ahmed developing at Inherited Games Studio?</legend>
+        <label><input type="radio" name="q5" value="a"> A multiplayer mobile game</label>
+        <label><input type="radio" name="q5" value="b"> A multiplayer VR escape room game</label>
+        <label><input type="radio" name="q5" value="c"> A single-player RPG</label>
+      </fieldset>
+
+      <fieldset>
+        <legend>6. Which project won 1st prize at the SMU Hackathon?</legend>
+        <label><input type="radio" name="q6" value="a"> 2D Images to 3D Model Converter</label>
+        <label><input type="radio" name="q6" value="b"> Denkmäler-Tour</label>
+        <label><input type="radio" name="q6" value="c"> Simulation of Patients in Medicine</label>
+      </fieldset>
+
+      <fieldset>
+        <legend>7. Which game engine does Ahmed specialize in?</legend>
+        <label><input type="radio" name="q7" value="a"> Unreal Engine</label>
+        <label><input type="radio" name="q7" value="b"> Unity</label>
+        <label><input type="radio" name="q7" value="c"> Godot</label>
+      </fieldset>
+
+      <fieldset>
+        <legend>8. What technology did Ahmed work with at Primatec Engineering?</legend>
+        <label><input type="radio" name="q8" value="a"> AWS Cloud Services</label>
+        <label><input type="radio" name="q8" value="b"> OpenStack</label>
+        <label><input type="radio" name="q8" value="c"> Microsoft Azure</label>
+      </fieldset>
+
+      <fieldset>
+        <legend>9. Which AR application did Ahmed develop for monuments in Germany?</legend>
+        <label><input type="radio" name="q9" value="a"> Heritage Explorer</label>
+        <label><input type="radio" name="q9" value="b"> Denkmäler-Tour</label>
+        <label><input type="radio" name="q9" value="c"> Monument AR Guide</label>
+      </fieldset>
+
+      <fieldset>
+        <legend>10. What programming language does Ahmed use with Unity?</legend>
+        <label><input type="radio" name="q10" value="a"> JavaScript</label>
+        <label><input type="radio" name="q10" value="b"> Python</label>
+        <label><input type="radio" name="q10" value="c"> C#</label>
+      </fieldset>
+
+      <div class="cta-row">
+        <button type="button" class="btn primary" onclick="corrigerQuiz()">Submit</button>
+        <button type="reset" class="btn ghost">Reset</button>
+      </div>
+      <p id="resultat" class="resultat" aria-live="polite"></p>
+    </form>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 - Ahmed Fakhfakh | Personal Portfolio</p>
+  </footer>
+
+  <script src="js/quiz.js"></script>
+</body>
+</html>
